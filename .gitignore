@@ -1,0 +1,47 @@
+# Swift、Xcode 與封裝後的應用程式
+/.build/
+/build/
+/.swiftpm/
+/DerivedData/
+*.app/
+
+# 使用者自有的原版遊戲與 DOS 資料檔
+/SGYJ/
+/original-game/
+/game-files/
+*.R3
+*.16P
+*.COM
+*.EXE
+
+# 執行期間的存檔與編輯器備份
+/Resources/cover.jpg
+/Save Backups/
+*.R3S
+*.R3M
+*.SAV
+*.bak
+
+# 遊戲／磁碟映像與下載封存檔
+*.zip
+*.7z
+*.rar
+*.lzh
+*.lha
+*.iso
+*.img
+*.ima
+*.dsk
+
+# DOSBox 是外部相依程式，不隨專案散布
+DOSBox*.app/
+dosbox*.app/
+DOSBox*/
+dosbox*/
+dosbox*.conf
+dosbox*.ini
+
+# Xcode 與 macOS 本機狀態
+xcuserdata/
+*.xcuserstate
+.DS_Store
